@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Common Changelog](https://common-changelog.org),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.6] - TBD
+
+### Changed
+
+- Updated dependencies for security. [`9a8f7f4`](https://github.com/jelmore1674/build-changelog/commit/9a8f7f4bc0005f2a7c19ee68d35dd2b11463dde8) | [Justin Elmore](https://github.com/jelmore1674)
+
 ## [2.0.5] - 2026-08-01
 
 ### Changed
@@ -543,6 +549,7 @@ _Read the [README.md](./README.md#complex-example) how to add changes._
 
 _Initial Release_
 
+[2.0.6]: https://github.com/jelmore1674/build-changelog/releases/tag/v2.0.6
 [2.0.5]: https://github.com/jelmore1674/build-changelog/releases/tag/v2.0.5
 [2.0.4]: https://github.com/jelmore1674/build-changelog/releases/tag/v2.0.4
 [2.0.3]: https://github.com/jelmore1674/build-changelog/releases/tag/v2.0.3
